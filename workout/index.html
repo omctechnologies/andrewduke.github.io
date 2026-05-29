@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Open in Overload</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; padding: 60px 24px; background: #1c1c1e; color: #fff; }
+    a { color: #ff9f0a; }
+  </style>
+</head>
+<body>
+  <p>Opening Overload…</p>
+  <p>Don't have the app? <a id="store" href="#">Download Overload on the App Store</a></p>
+  <script>
+    var storeURL = 'https://apps.apple.com/app/id[YOUR_APP_STORE_ID]';
+    document.getElementById('store').href = storeURL;
+    setTimeout(function() { window.location.href = storeURL; }, 2000);
+  </script>
+</body>
+</html>

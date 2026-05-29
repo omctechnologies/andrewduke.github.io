@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9SQUWJ6SQA.com.andrewduke.overload"],
+        "components": [
+          { "/": "/workout*", "comment": "Overload workout share links" }
+        ]
+      }
+    ]
+  }
+}
